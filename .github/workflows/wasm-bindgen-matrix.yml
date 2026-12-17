@@ -1,7 +1,7 @@
 name: wasm-bindgen matrix
 
 # Each job pins wasm-bindgen to one exact version in the runner workspace, then builds and tests.
-# The versions 0.2.95, 0.2.105, and 0.2.128 cover the three glue shapes that the loader patches.
+# The versions 0.2.95, 0.2.105, 0.2.128, and 0.2.130 cover the four glue shapes that the loader patches.
 
 on:
     push:
@@ -25,7 +25,7 @@ jobs:
         strategy:
             fail-fast: false
             matrix:
-                version: [ "0.2.95", "0.2.105", "0.2.128" ]
+                version: [ "0.2.95", "0.2.105", "0.2.128", "0.2.130" ]
                 test: [ ., example/node-bun, example/node-webpack, example/web-webpack, example/typed-imports, example/esbuild, example/rspack, example/rollup, example/vite, example/next, example/next15, example/next-turbopack, example/electron, example/workspace ]
         steps:
             -   uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
