@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [4.5.1](https://github.com/yeskiy/rustwasm-loader/compare/v4.5.0...v4.5.1) (2026-12-18)
+
 ## [4.5.0](https://github.com/yeskiy/rustwasm-loader/compare/v4.4.1...v4.5.0) (2026-10-15)
 
 ### Features
